@@ -49,6 +49,10 @@ Each chapter basically tells us
 Below is a collection of such "typing algorithm"s appeared in chapter 1 - 20.
 
 **TODO**: finish the table
+**TODO**: change "operation" with a better name
+
+| Metatheory | Operation |
+|
 
 | Chapter | New operations | Type identification axioms/theorems |
 |---------|----------------|-------------------------------------|
