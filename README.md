@@ -1,7 +1,7 @@
 # Neo Principia
 [![Screenshot](./header.png)](https://www.youtube.com/watch?v=MMD9n-YZ93o)
 
-Continuation of [Principia Mathematica's formalization](https://github.com/LogicalAtomist/principia) by Landon Elkind.
+Continuation of [Principia Mathematica's formalization](https://github.com/LogicalAtomist/principia) by Landon Elkind. Shallow embedding of Principia Mathematica in Rocq.
 
 ## Why working on it
 - Principia Mathematica has a stable version
