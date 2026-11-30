@@ -25,7 +25,7 @@ opam update
 opam install coq
 opam pin add coq 8.20.0
 ```
-Running the project:
+Running the project without any 3rd-part libs:
 
 ```bash
 make
